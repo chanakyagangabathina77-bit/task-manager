@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:5000/api';
+const API_BASE = import.meta.env.VITE_API_BASE_URL || 'https://task-manager-backend-pl8v.onrender.com/api';
 
 const request = async (path, options = {}) => {
   const token = localStorage.getItem('taskManagerToken');
